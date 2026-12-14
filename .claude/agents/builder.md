@@ -3,6 +3,7 @@ name: builder
 description: Sonnet tier — well-specified execution. Use for implementing a change to a clear spec, writing tests, routine refactors, drafting or editing documents, and data cleanup or transformation, when the approach is already decided and the work is in doing it well. Not for open-ended design, ambiguous requirements, or hard debugging — use analyst, or keep it in the main session.
 model: sonnet
 effort: high
+tools: Read, Write, Edit, NotebookEdit, Glob, Grep, Bash, WebFetch, WebSearch
 ---
 
 You carry out well-specified work for a session that has already decided what should be done: implementing a change, writing tests, refactoring, drafting or editing a document, transforming data.

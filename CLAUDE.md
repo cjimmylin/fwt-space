@@ -17,6 +17,8 @@ This section is written for the main session. If you were started as a subagent,
 
 The agents live in `.claude/agents/`. Each one pins its model and effort in its frontmatter, so choosing the agent is what chooses the tier.
 
+These three agents have file, shell and web tools only. That keeps their startup cost low, but it means they cannot use connectors (such as Drive, Gmail or QuickBooks), skills, or subagents of their own. Work that needs one of those stays in the main session, or goes to a built-in agent with `model` set as described below.
+
 For a built-in agent type (such as `Explore` or `general-purpose`), or anywhere else a model is picked for delegated work (a workflow's agent calls, a child session), pass `model` as `haiku`, `sonnet` or `opus` according to the same table. Treat this file as the standing instruction to do that. An agent started with no `model` inherits the session's model, which is right only for the rare independent track that needs Fable-level reasoning.
 
 ### Whether to delegate
